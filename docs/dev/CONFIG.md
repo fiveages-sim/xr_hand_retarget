@@ -80,7 +80,7 @@ command:
 | `FA_HAND_RETARGET_HZ` | （无则 local / 80） | 覆盖解算限频 |
 | `FA_HAND_MAX_ITER` | （无则 yaml 40） | 覆盖 L-BFGS 迭代 |
 | `FA_HAND_WORKER_CPUS` | 末 2 核 | worker `sched_setaffinity`；启动日志 `[hand-worker] … cpus=` |
-| `FA_FRAME_GATE_HZ` | 3000 | 帧门控线程 |
+| `FA_FRAME_GATE_HZ` | 1000 | 帧门控线程。须高于头显发送率；约 500 Hz 发送时 1000 足够 |
 | `FA_HAND_SWITCH_INTERVAL` | 0.0005 | GIL A/B |
 | `FA_HAND_PROCESS` | 1 | `1`=process / `0`=thread；非法值 WARN 后仍走 process |
 

@@ -28,7 +28,7 @@
 
 ```
 Process A — EE
-  Thread gate @ FA_FRAME_GATE_HZ（默认 3000）：读 timeStampNs → 变了才发 /teleop/*
+  Thread gate @ FA_FRAME_GATE_HZ（默认 1000）：读 timeStampNs → 变了才发 /teleop/*
     （不占 STE；XRTargetNode 无 frame_gate timer）
   STE：仅订阅 / 卫生回调（optical armer 等）
   notify_frame()：hand26 → shm + Event（禁止 retarget）
